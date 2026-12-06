@@ -1,0 +1,9 @@
+body { margin: 0; background: #16171B; color: #E8E6E0; font-family: Pretendard, "Malgun Gothic", system-ui, sans-serif; line-height: 1.7; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 32px 0 8px; color: #F2F0EA; }
+.lead { font-size: 17px; color: #C9CBD2; }
+.date { color: #8A8D96; font-size: 14px; }
+a { color: #8AB8FF; }
+nav { margin-top: 40px; padding-top: 16px; border-top: 1px solid #2A2C33; }
+li { margin: 4px 0; }
